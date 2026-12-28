@@ -1,0 +1,9 @@
+{
+  "name": "weft-site",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
